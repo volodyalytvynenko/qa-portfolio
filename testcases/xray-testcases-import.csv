@@ -1,0 +1,596 @@
+Issue Type,Issue key,Summary,Priority,Status,Created,Updated
+Test,TC-633,Nickname field should have min 3 and max 30 characters limit,Medium,To Do,03/Jun/24 8:27 AM,03/Jun/24 8:27 AM
+Test,TC-632,User can change his avatar,Medium,To Do,03/Jun/24 8:26 AM,03/Jun/24 8:26 AM
+Test,TC-631,Transaction ID field in Transaction Question screen should have 30 characters max characters limit,Medium,To Do,03/Jun/24 8:24 AM,03/Jun/24 8:24 AM
+Test,TC-630,In Transaqtion question - transaction ID field should be visible and mandatory ,Medium,To Do,03/Jun/24 8:23 AM,03/Jun/24 8:23 AM
+Test,TC-629,"Info about Version of app, users browser and User ID should be sent with question to admin",Medium,To Do,03/Jun/24 8:21 AM,03/Jun/24 8:21 AM
+Test,TC-628,"Any question screen should contain Version of app, Browser info and User ID",Medium,To Do,03/Jun/24 8:19 AM,03/Jun/24 8:19 AM
+Test,TC-627,"In Any question screen User should see Admin-recipient email adress, sender(own) email-adress and Subject ",Medium,To Do,03/Jun/24 8:18 AM,03/Jun/24 8:18 AM
+Test,TC-626,Any question should have minimum 20 and maximum 250 characters limit,Medium,To Do,03/Jun/24 8:17 AM,03/Jun/24 8:17 AM
+Test,TC-625,Any question type should have short description under it's button,Medium,To Do,03/Jun/24 8:16 AM,03/Jun/24 8:16 AM
+Test,TC-624,"Help center should have three types of question : Account, Transaction and General",Medium,To Do,03/Jun/24 8:15 AM,03/Jun/24 8:15 AM
+Test,TC-623,Help center screen should contain correct text with users nickname in title and three buttons with question type,Medium,To Do,03/Jun/24 8:15 AM,03/Jun/24 8:15 AM
+Test,TC-622,As a User I can open Help Center if I need support with any question about my account/transaction or General question,Medium,To Do,03/Jun/24 8:14 AM,03/Jun/24 8:14 AM
+Test,TC-621,"While system is in maintenance mode - User can open screen with info about maintenance mode through ""See details"" button near red-text message",Medium,To Do,03/Jun/24 8:12 AM,03/Jun/24 8:12 AM
+Test,TC-620,While system is in maintenance mode - User should see red-text message about it in any MT/FT operation screen,Medium,To Do,03/Jun/24 8:10 AM,03/Jun/24 8:10 AM
+Test,TC-619,While system is in maintenance mode - any operations with MT/FT should be blocked,Medium,To Do,03/Jun/24 8:09 AM,03/Jun/24 8:09 AM
+Test,TC-618,"As a User I can see system under Maintenance mode, so that I can`t use the system and system force me to install new app version",Medium,To Do,03/Jun/24 8:09 AM,03/Jun/24 8:09 AM
+Test,TC-617,Correct text with users nickname in title should be visible in account deletion screen,Medium,To Do,03/Jun/24 8:07 AM,03/Jun/24 8:07 AM
+Test,TC-616,If User triggers account deletion flow he should be asked through pop-up before completing deletion,Medium,To Do,03/Jun/24 8:06 AM,03/Jun/24 8:06 AM
+Test,TC-615,"If User opens account deletion screen with money on balance - ""Please empty your account"" message should be displayed",Medium,To Do,03/Jun/24 8:04 AM,03/Jun/24 8:04 AM
+Test,TC-614,Account can be deleted only after User sold all ownings and has empty account,Medium,To Do,03/Jun/24 8:03 AM,03/Jun/24 8:03 AM
+Test,TC-613,"As a User I can Delete account, so that I can permanently delete it",Medium,To Do,03/Jun/24 8:02 AM,03/Jun/24 8:02 AM
+Test,TC-611,"Short details about market status in special date should have date, price in moment of market opening , price in moment of market closing and percent of change between prices",Medium,To Do,30/Apr/24 6:36 AM,30/Apr/24 6:36 AM
+Test,TC-610,"As a User I can see short details about market status 1day, 1week, 1month, 1year ago",Medium,To Do,30/Apr/24 6:35 AM,30/Apr/24 6:35 AM
+Test,TC-609,Current price of selected MT in graphic should have light-yellow font and dark-yellow backgroud ,Medium,To Do,30/Apr/24 6:32 AM,30/Apr/24 6:32 AM
+Test,TC-608,Current price should be always visible in that part of the graphic that reflects the current moment,Medium,To Do,30/Apr/24 6:31 AM,30/Apr/24 6:31 AM
+Test,TC-607,"As a User i can open Sell menu by clicking red ""Sell"" button",Medium,To Do,30/Apr/24 6:28 AM,30/Apr/24 6:28 AM
+Test,TC-606,"As a User i can open Buy menu by clicking green ""Buy"" button",Medium,To Do,30/Apr/24 6:27 AM,30/Apr/24 6:27 AM
+Test,TC-605,Latest price changes of selected MT should be visible in percent equivalent according to selected date,Medium,To Do,30/Apr/24 6:27 AM,30/Apr/24 6:27 AM
+Test,TC-604,Current price and latest change in price in percent equivalent should be live streamed,Medium,To Do,30/Apr/24 6:25 AM,30/Apr/24 6:25 AM
+Test,TC-603,As a User I can change system currency by clicking button near current price of selected MT,Medium,To Do,30/Apr/24 6:24 AM,30/Apr/24 6:24 AM
+Test,TC-602,Current price of selected MT should be visible,Medium,To Do,30/Apr/24 6:23 AM,30/Apr/24 6:23 AM
+Test,TC-601,"If user pressed ""Hide sensative info"" button, Any account values should be hidden under 6 stars and tilda should be removed before converted values ",Medium,To Do,18/Apr/24 7:54 AM,18/Apr/24 7:54 AM
+Test,TC-600,"If User selected ""All"" option inside Date section any other option should be deselected",Medium,To Do,18/Apr/24 7:51 AM,18/Apr/24 7:51 AM
+Test,TC-599,"After resetting filters, user should click ""Apply"" button to see all activities without filtering",Medium,To Do,18/Apr/24 7:50 AM,18/Apr/24 7:50 AM
+Test,TC-598,"If user did not any filtering ""Apply"" button should be disabled and grayed out",Medium,To Do,18/Apr/24 7:49 AM,18/Apr/24 7:49 AM
+Test,TC-597,"If user did any filtering Greyed out ""Apply button"" should become Yellow and clickable and ""Close"" button should be replaced with ""Reset"" ",Medium,To Do,18/Apr/24 7:49 AM,18/Apr/24 7:49 AM
+Test,TC-596,"""Date"" section should be visible with 6 options (All, This week, Last 7 days, This month, Last 30 days, Previous month)",Medium,To Do,18/Apr/24 7:47 AM,18/Apr/24 7:47 AM
+Test,TC-595,"If user clicked ""All"" option in transaction type section, any other option should be deselected",Medium,To Do,18/Apr/24 7:46 AM,18/Apr/24 7:46 AM
+Test,TC-594,"Transaction Type section should be visible with 3 options (All, Deposit, Withdraw)",Medium,To Do,18/Apr/24 7:45 AM,18/Apr/24 7:45 AM
+Test,TC-593,"As a User I can see ""Token"" section that have only one option (Selected FT)",Medium,To Do,18/Apr/24 7:44 AM,18/Apr/24 7:44 AM
+Test,TC-592,"""Filter"" title should be visible on top of filters screen",Medium,To Do,18/Apr/24 7:43 AM,18/Apr/24 7:43 AM
+Test,TC-591,"If user did not any filtering he can close filters also by clicking bottom ""Close"" button",Medium,To Do,18/Apr/24 7:42 AM,18/Apr/24 7:42 AM
+Test,TC-590,"As a User, I can close filters by clicking top right ""Close"" button",Medium,To Do,18/Apr/24 7:41 AM,18/Apr/24 7:41 AM
+Test,TC-589,"If activity was canceled it should have red circle over icon and small red cross in corner of icon, Also amount of money text should be red",Medium,To Do,18/Apr/24 7:40 AM,18/Apr/24 7:40 AM
+Test,TC-588,"Each activity in activity list should conatain Type of activity, amount of money, currency, source, endpoint and status ",Medium,To Do,18/Apr/24 7:38 AM,18/Apr/24 7:38 AM
+Test,TC-587,"As a User, I can open filters by clicking ""Filter"" button, that located in front of highest date title in list",Medium,To Do,18/Apr/24 7:35 AM,18/Apr/24 7:35 AM
+Test,TC-586,Activities groups should be separated with centered title that contains date when transactions were made,Medium,To Do,18/Apr/24 7:33 AM,18/Apr/24 7:33 AM
+Test,TC-585,"After bottom sheet activity list was fully expanded title should be changed to FT currency , amount of it and converted into system currency FT amount  ",Medium,To Do,18/Apr/24 7:31 AM,18/Apr/24 7:31 AM
+Test,TC-584,"As a User , I can open activity list with selected FT by swiping up bottom sheet",Medium,To Do,18/Apr/24 7:29 AM,18/Apr/24 7:29 AM
+Test,TC-583,"As a User, I can open Withdraw screen by clicking withdraw button on FT account details screen",Medium,To Do,18/Apr/24 7:26 AM,18/Apr/24 7:26 AM
+Test,TC-582,"As a User , I can open Deposit screen by clicking deposit button on FT account details screen",Medium,To Do,18/Apr/24 7:26 AM,18/Apr/24 7:26 AM
+Test,TC-581,PVS in percents should be visible under total account value converter,Medium,To Do,18/Apr/24 7:25 AM,18/Apr/24 7:25 AM
+Test,TC-580,"As a User , I can click on arrow button near the system currency conversation to pick another system currency",Medium,To Do,18/Apr/24 7:24 AM,18/Apr/24 7:24 AM
+Test,TC-579, Total account value converted into system currency should be visible under the total account value,Medium,To Do,18/Apr/24 7:22 AM,18/Apr/24 7:22 AM
+Test,TC-578,Account total value should be visible and have 8 or less numbers after comma,Medium,To Do,18/Apr/24 7:20 AM,18/Apr/24 7:20 AM
+Test,TC-577,"As a User i can hide all sensative info (Account values in numbers) by clicking ""Hide sensative info"" button",Medium,To Do,18/Apr/24 7:19 AM,18/Apr/24 7:19 AM
+Test,TC-576,"Hide sensative info button should be visible and clickable near ""Account value"" title",Medium,To Do,18/Apr/24 7:18 AM,18/Apr/24 7:18 AM
+Test,TC-575,As a User I can see small icon of currency that was selected in accounts screen,Medium,To Do,18/Apr/24 7:17 AM,18/Apr/24 7:17 AM
+Test,TC-574,As a User I can leave FT account details screen by back button or swipe from left edge to right,Medium,To Do,18/Apr/24 7:15 AM,18/Apr/24 7:15 AM
+Test,TC-573,Back button should be visible and clickable at the top left corner of FT account details screen,Medium,To Do,18/Apr/24 7:14 AM,18/Apr/24 7:14 AM
+Test,TC-572,Information button should be visible and clickable at the top right corner of FT account details screen,Medium,To Do,18/Apr/24 7:14 AM,18/Apr/24 7:14 AM
+Test,TC-571,Title with selected FT and short description should be visibe at the top of FT account details screen,Medium,To Do,18/Apr/24 7:13 AM,18/Apr/24 7:13 AM
+Test,TC-568,As a user I can see my own avatar at top left corner of homescreen,Medium,To Do,15/Apr/24 7:32 AM,15/Apr/24 7:32 AM
+Test,TC-566,"User can restore his pin-code with email, by clicking ""Forgot PIN, Sign in with email"" button",Medium,To Do,12/Apr/24 12:08 PM,12/Apr/24 12:08 PM
+Test,TC-564,"If User has poor internet connection while filtering ""Waiting for network..."" message should be visible below title",Medium,To Do,11/Apr/24 8:19 AM,11/Apr/24 8:19 AM
+Test,TC-563,"If server is not responding while user is filtering, ""Waiting for server..."" message should be visible below title",Medium,To Do,11/Apr/24 8:19 AM,11/Apr/24 8:19 AM
+Test,TC-562,"If the server is not responding while User is filtering, ""Server isn't responding"" error and a ""Try again"" button should be visible",Medium,To Do,11/Apr/24 8:18 AM,11/Apr/24 8:18 AM
+Test,TC-561,"If the user has poor internet connection while filtering, ""No internet connection"" error and a ""Try again"" button should be visible",Medium,To Do,11/Apr/24 8:17 AM,11/Apr/24 8:17 AM
+Test,TC-560,"If user selected wrong filters, ""Oops , filter can't be applied"" error and ""Reset filters"" button should be visible",Medium,To Do,11/Apr/24 8:16 AM,11/Apr/24 8:16 AM
+Test,TC-559," If user selected filters that doesn't match any transaction , ""Nothing matches your search"" error and ""Reset filters"" button should be visible",Medium,To Do,11/Apr/24 8:16 AM,11/Apr/24 8:16 AM
+Test,TC-558,"User can see ""Date"" section with 6 options available (All / This week/ Last 7 days / This month / Last 30 days / Previous month)",Medium,To Do,11/Apr/24 8:16 AM,11/Apr/24 8:16 AM
+Test,TC-557,"If User selected ""All"" option in ""Date"" section , any other option should automatically become unselected",Medium,To Do,11/Apr/24 8:15 AM,11/Apr/24 8:15 AM
+Test,TC-556,"If User selected ""All"" option in ""type of transaction"" section , any other option should automatically become unselected",Medium,To Do,11/Apr/24 8:15 AM,11/Apr/24 8:15 AM
+Test,TC-555,"User can choose only one or several options in ""Transaction Type"" and ""Date"" sections of filters",Medium,To Do,11/Apr/24 8:14 AM,11/Apr/24 8:14 AM
+Test,TC-554,"User can see ""Transaction Type"" section with 5 options (All / Buy / Sell / Send / Receive )",Medium,To Do,11/Apr/24 8:13 AM,11/Apr/24 8:13 AM
+Test,TC-553,"User can see infoming ""Token"" filter with only one option (MT that was chosen in Accounts screen)",Medium,To Do,11/Apr/24 8:13 AM,11/Apr/24 8:13 AM
+Test,TC-552,"User can reset all filters by clicking ""Reset"" button",Medium,To Do,11/Apr/24 8:13 AM,11/Apr/24 8:13 AM
+Test,TC-551,"If user applied any filters, the gray ""Apply"" button should be changed to yellow.",Medium,To Do,11/Apr/24 8:12 AM,11/Apr/24 8:12 AM
+Test,TC-550,"If user applied any filters, the bottom ""Close"" button should be replaced with a ""Reset"" button.",Medium,To Do,11/Apr/24 8:11 AM,11/Apr/24 8:11 AM
+Test,TC-549,"User can close the filters screen by clicking the top right ""close"" button or another ""close"" button at the bottom of the screen.",Medium,To Do,11/Apr/24 8:10 AM,11/Apr/24 8:10 AM
+Test,TC-548,"User can open filters by clicking ""Filters"" button in top right corner of activity list",Medium,To Do,11/Apr/24 8:09 AM,11/Apr/24 8:09 AM
+Test,TC-547,Activities should be separated with dates of implementation in activity list,Medium,To Do,11/Apr/24 8:08 AM,11/Apr/24 8:08 AM
+Test,TC-546,After activity list was fully opened user should see new title with Name / Amount / Equivalent in system currency,Medium,To Do,11/Apr/24 8:08 AM,11/Apr/24 8:08 AM
+Test,TC-545,"While user is doing slide from bottom to top gesture, background should be gradually blurred",Medium,To Do,11/Apr/24 8:07 AM,11/Apr/24 8:07 AM
+Test,TC-544,User can open current account activity list by slide from bottom to top gesture on Account Details screen,Medium,To Do,11/Apr/24 8:06 AM,11/Apr/24 8:06 AM
+Test,TC-543,User can see the state of market/price of MT in current moment in top right corner of gold portfolio dynamic,Medium,To Do,11/Apr/24 8:05 AM,11/Apr/24 8:05 AM
+Test,TC-542,User can see tooltip with time and price information by clicking on any period of gold portfolio dynamics,Medium,To Do,11/Apr/24 8:04 AM,11/Apr/24 8:04 AM
+Test,TC-541,User can choose time period of gold portfolio dynamics between 1d/1w/1m/1Y/All,Medium,To Do,11/Apr/24 8:04 AM,11/Apr/24 8:04 AM
+Test,TC-540,User can hide gold portfolio dynamics by clicking arrow button,Medium,To Do,11/Apr/24 8:04 AM,11/Apr/24 8:04 AM
+Test,TC-539,Gold portfolio dynamics should be visible and clickable,Medium,To Do,11/Apr/24 8:03 AM,11/Apr/24 8:03 AM
+Test,TC-538,"As a User, I can open Withdraw screen by clicking ""Withdraw"" button",Medium,To Do,11/Apr/24 8:03 AM,11/Apr/24 8:03 AM
+Test,TC-537,"As a User, I can open Send screen by clicking ""Send"" button",Medium,To Do,11/Apr/24 8:03 AM,11/Apr/24 8:03 AM
+Test,TC-536,"As a User, I can open Sell screen by clicking ""Sell"" button",Medium,To Do,11/Apr/24 8:02 AM,11/Apr/24 8:02 AM
+Test,TC-535,"As a User, I can open Buy screen by clicking ""buy"" button",Medium,To Do,11/Apr/24 8:02 AM,11/Apr/24 8:02 AM
+Test,TC-534,"As a user i can hide all account values information by clicking ""Hide"" button",Medium,To Do,11/Apr/24 8:02 AM,11/Apr/24 8:02 AM
+Test,TC-533,Under the system currency equivalent user can see last 30 days price changes percentage and PVS,Medium,To Do,11/Apr/24 8:01 AM,11/Apr/24 8:01 AM
+Test,TC-532,User can change system currency by clicking arrow button,Medium,To Do,11/Apr/24 8:01 AM,11/Apr/24 8:01 AM
+Test,TC-531,Under the total value user can see Equivalent of it in system currency,Medium,To Do,11/Apr/24 8:01 AM,11/Apr/24 8:01 AM
+Test,TC-530,Total value should be visible and contain 8 digits after comma,Medium,To Do,11/Apr/24 8:00 AM,11/Apr/24 8:00 AM
+Test,TC-529,User can update all information by slide down gesture,Medium,To Do,11/Apr/24 7:59 AM,11/Apr/24 7:59 AM
+Test,TC-528,Metal token/Currency title should be visible on top of screen,Medium,To Do,11/Apr/24 7:59 AM,11/Apr/24 7:59 AM
+Test,TC-527,User can change system currency by clicking arrow button near total account value ,Medium,To Do,10/Apr/24 7:48 AM,10/Apr/24 7:48 AM
+Test,TC-526,Selected MT/System currency title should be visible on top of the screen,Medium,To Do,10/Apr/24 7:28 AM,30/Apr/24 6:19 AM
+Test,TC-525,User can update accounts screen by pull down gesture,Medium,To Do,05/Apr/24 7:06 AM,05/Apr/24 7:06 AM
+Test,TC-524,User can update activity list by pull down gesture,Medium,To Do,05/Apr/24 7:06 AM,05/Apr/24 7:06 AM
+Test,TC-523,"""Reset filter"" button should be visible and clickable below the ""Ooops filter can't be applied"" message",Medium,To Do,05/Apr/24 7:02 AM,05/Apr/24 7:02 AM
+Test,TC-522,"If filtering criteria did not work correct, ""Ooops, filter can't be applied"" message should be visible",Medium,To Do,05/Apr/24 7:02 AM,05/Apr/24 7:02 AM
+Test,TC-521,"""Reset filter"" button should be visible and clickable below the ""Nothing matching your search message"" message",Medium,To Do,05/Apr/24 7:00 AM,05/Apr/24 7:00 AM
+Test,TC-520,"If user don't have any transaction that suits filters user applied, ""Nothing matches your search"" message should be visible",Medium,To Do,05/Apr/24 6:59 AM,05/Apr/24 6:59 AM
+Test,TC-519,"User can apply all filters by clicking ""Apply filter"" button",Medium,To Do,05/Apr/24 6:56 AM,05/Apr/24 6:56 AM
+Test,TC-518,User can pick only one selection in Date section of filter menu,Medium,To Do,05/Apr/24 6:55 AM,05/Apr/24 6:55 AM
+Test,TC-517,"If in Token section User select ""All"" any other currencies should be unselected",Medium,To Do,05/Apr/24 6:54 AM,05/Apr/24 6:54 AM
+Test,TC-516,User can select one or couple of token currencies in Token section of filters menu,Medium,To Do,05/Apr/24 6:53 AM,05/Apr/24 6:53 AM
+Test,TC-515,"If in transaction type section User select ""All"" any other type should be unselected",Medium,To Do,05/Apr/24 6:52 AM,05/Apr/24 6:52 AM
+Test,TC-514,User can pick one or couple of transaction types,Medium,To Do,05/Apr/24 6:51 AM,05/Apr/24 6:51 AM
+Test,TC-513,User can close filters menu by swiping from top of screen to bottom,Medium,To Do,05/Apr/24 6:50 AM,05/Apr/24 6:50 AM
+Test,TC-512,"User can reset all filters by clicking top-right ""Reset"" button",Medium,To Do,05/Apr/24 6:49 AM,05/Apr/24 6:49 AM
+Test,TC-511,"""Filters"" title should be visible in top-left corner",Medium,To Do,05/Apr/24 6:49 AM,05/Apr/24 6:49 AM
+Test,TC-510,User can open a filter menu by clicking filter button in top-right corner of activities list,Medium,To Do,05/Apr/24 6:46 AM,05/Apr/24 6:46 AM
+Test,TC-509,User can copy Sender ID by clicking copy button in activity details panel,Medium,To Do,05/Apr/24 6:43 AM,05/Apr/24 6:43 AM
+Test,TC-508,Any activity should have a red accent color in activity details panel if it was failed,Medium,To Do,05/Apr/24 6:41 AM,05/Apr/24 6:42 AM
+Test,TC-507,Any activity should have a green accent color in activity details panel if it was executed,Medium,To Do,05/Apr/24 6:41 AM,05/Apr/24 6:42 AM
+Test,TC-506,User can expand and hide Transaction ID by clicking arrow button in activity details panel,Medium,To Do,05/Apr/24 6:39 AM,05/Apr/24 6:39 AM
+Test,TC-505,"User can see operation in blockchain by clicking ""Show in blockchain"" button in activity details panel",Medium,To Do,05/Apr/24 6:37 AM,05/Apr/24 6:37 AM
+Test,TC-504,"User can see type, full date and time, recipient/sender Name and id, status, quantity, fee and transaction ID of activity in activity details panel",Medium,To Do,05/Apr/24 6:34 AM,05/Apr/24 6:34 AM
+Test,TC-503,User can open full activity details panel by clicking on activity in list,Medium,To Do,05/Apr/24 6:30 AM,05/Apr/24 6:30 AM
+Test,TC-502,"Any activity should contain type, recipient, currency and quantity",Medium,To Do,05/Apr/24 6:28 AM,05/Apr/24 6:28 AM
+Test,TC-501,All of users activities should be separated with date text,Medium,To Do,05/Apr/24 6:26 AM,05/Apr/24 6:26 AM
+Test,TC-500,Filter button should be visible and clickable in top-right corner of screen ,Medium,To Do,05/Apr/24 6:24 AM,05/Apr/24 6:24 AM
+Test,TC-499,"""Activity"" title should be visible ",Medium,To Do,05/Apr/24 6:23 AM,05/Apr/24 6:23 AM
+Test,TC-498,User can see his values in the percentage ratio in the middle of accounts chart,Medium,To Do,04/Apr/24 7:51 AM,04/Apr/24 7:51 AM
+Test,TC-497,Any of users values should be visible in own and picked by user currency,Medium,To Do,04/Apr/24 7:49 AM,04/Apr/24 7:49 AM
+Test,TC-496,User can see his own values in bottom part of Accounts chart,Medium,To Do,04/Apr/24 7:47 AM,04/Apr/24 7:47 AM
+Test,TC-495,User can enter Send screen by clicking Send button,Medium,To Do,04/Apr/24 7:47 AM,04/Apr/24 7:47 AM
+Test,TC-494,User can enter Sell screen by clicking Sell button,Medium,To Do,04/Apr/24 7:46 AM,04/Apr/24 7:46 AM
+Test,TC-493,User can enter Buy screen by clicking Buy button,Medium,To Do,04/Apr/24 7:46 AM,04/Apr/24 7:46 AM
+Test,TC-492,User can enter Deposit screen by clicking Deposit button,Medium,To Do,04/Apr/24 7:46 AM,04/Apr/24 7:46 AM
+Test,TC-491,Four buttons 1d/1w/1m/1Y should be visible and clickable,Medium,To Do,04/Apr/24 7:45 AM,04/Apr/24 7:45 AM
+Test,TC-490,User can modify date period of portfolio value over time graphic by four buttons below graphic,Medium,To Do,04/Apr/24 7:44 AM,04/Apr/24 7:44 AM
+Test,TC-489,"User can click on any place of graphic and see date, time and price in that period",Medium,To Do,04/Apr/24 7:43 AM,04/Apr/24 7:43 AM
+Test,TC-488,User can hide portfolio value over time graphic by clicking arrow button,Medium,To Do,04/Apr/24 7:42 AM,04/Apr/24 7:42 AM
+Test,TC-487,"""Activity"" button should be visible and clickable at the top right corner",Medium,To Do,04/Apr/24 7:41 AM,04/Apr/24 7:41 AM
+Test,TC-486,User can change currency of total account value by switching it in drop down menu,Medium,To Do,04/Apr/24 7:40 AM,04/Apr/24 7:40 AM
+Test,TC-485,Total account value should be visible and have two digits after comma,Medium,To Do,04/Apr/24 7:39 AM,04/Apr/24 7:39 AM
+Test,TC-484,"""Apply Card"" button should be visible",Medium,To Do,04/Apr/24 7:38 AM,04/Apr/24 7:38 AM
+Test,TC-483,"User can check transactions made with credit cards by clicking ""Apply Card"" button",Medium,To Do,04/Apr/24 7:37 AM,04/Apr/24 7:37 AM
+Test,TC-482,"User can hide account values by turning on ""Hide"" tumbler",Medium,To Do,04/Apr/24 7:36 AM,04/Apr/24 7:36 AM
+Test,TC-481,"""Hide"" tumbler should be visible and clickable",Medium,To Do,04/Apr/24 7:27 AM,04/Apr/24 7:27 AM
+Test,TC-480,"""Accounts"" title should be visible on top of the screen",Medium,To Do,04/Apr/24 7:25 AM,04/Apr/24 7:25 AM
+Test,TC-479,Any button of tab bar should send unauthorized user to SignIn/ SignUp screen,Medium,To Do,04/Apr/24 7:20 AM,04/Apr/24 7:20 AM
+Test,TC-478,Any button on homescreen will send Unauthorized user to SignIn/ SignUp screen,Medium,To Do,04/Apr/24 6:02 AM,04/Apr/24 6:02 AM
+Test,TC-477,User can see tab bar on the bottom of the screen,Medium,To Do,04/Apr/24 6:01 AM,04/Apr/24 6:02 AM
+Test,TC-476,Price and 24h Change displayed correctly,Medium,To Do,04/Apr/24 6:01 AM,04/Apr/24 6:01 AM
+Test,TC-475,Banner with information about Trading Spots are displayed and clickable,Medium,To Do,04/Apr/24 6:01 AM,04/Apr/24 6:02 AM
+Test,TC-474,"Trading spot  , Price (Currency) and 24h Change labels are displayed",Medium,To Do,04/Apr/24 6:01 AM,04/Apr/24 6:01 AM
+Test,TC-473,Each of 4 banners on homescreens middle are displayed and clickable,Medium,To Do,04/Apr/24 6:01 AM,04/Apr/24 6:01 AM
+Test,TC-472,User can slide between 4 banners on middle of  homescreen,Medium,To Do,04/Apr/24 6:01 AM,04/Apr/24 6:01 AM
+Test,TC-471,Authorized User can open iCenter screen by tapping iCenter Button on homescreen,Medium,To Do,04/Apr/24 6:00 AM,04/Apr/24 6:00 AM
+Test,TC-470,Authorized User can open activity screen by tapping activity button on homescreen ,Medium,To Do,04/Apr/24 6:00 AM,04/Apr/24 6:00 AM
+Test,TC-469,Authorized User can open swop screen by tapping swop button on homescreen ,Medium,To Do,04/Apr/24 6:00 AM,04/Apr/24 6:00 AM
+Test,TC-468,Authorized User can open send screen by tapping send button on homescreen ,Medium,To Do,04/Apr/24 6:00 AM,04/Apr/24 6:00 AM
+Test,TC-467,Authorized User can open Withdraw screen by tapping Withdraw button on homescreen ,Medium,To Do,04/Apr/24 6:00 AM,04/Apr/24 6:00 AM
+Test,TC-466,Authorized User can open Sell screen by tapping Sell button on homescreen ,Medium,To Do,04/Apr/24 5:59 AM,04/Apr/24 5:59 AM
+Test,TC-465,Authorized User can open buy screen by tapping Buy button on homescreen,Medium,To Do,04/Apr/24 5:59 AM,04/Apr/24 5:59 AM
+Test,TC-464,Authorized User can open deposit screen by tapping Deposit button on homescreen ,Medium,To Do,04/Apr/24 5:59 AM,04/Apr/24 5:59 AM
+Test,TC-463,Authorized user can open profile info by taping on avatar in the top left corner of homescreen,Medium,To Do,04/Apr/24 5:59 AM,15/Apr/24 10:48 AM
+Test,TC-462,"After the last banner , user can see animation of sliding to the first banner in array",Medium,To Do,04/Apr/24 5:59 AM,04/Apr/24 6:03 AM
+Test,TC-461,Banners sliding automatically once in 5 second,Medium,To Do,04/Apr/24 5:58 AM,04/Apr/24 6:03 AM
+Test,TC-460,User can switch between four sliders on the top of homescreen,Medium,To Do,04/Apr/24 5:58 AM,04/Apr/24 5:58 AM
+Test,TC-459,"User can see ""the app"" logo on the top of the screen",Medium,To Do,04/Apr/24 5:58 AM,04/Apr/24 5:58 AM
+Test,TC-457,System currency should be applied to the exchange rates if the user selects a credit card as a payment method,Medium,To Do,13/Feb/24 3:30 AM,13/Feb/24 3:30 AM
+Test,TC-456,User is focused on the MT field by default at the initial screen state,Medium,To Do,13/Feb/24 3:28 AM,13/Feb/24 3:28 AM
+Test,TC-455,Error state should be reset after the user clears an input field by clicking on the opposite field or manually,Medium,To Do,13/Feb/24 3:21 AM,13/Feb/24 3:27 AM
+Test,TC-454,MT quantity values should be updated after the user updates the order price if the specified with FT amount to buy,Medium,To Do,13/Feb/24 3:20 AM,13/Feb/24 3:23 AM
+Test,TC-453,A maximum limit error is displayed if the user is trying to execute an order with a purchase price more than the available limit,Medium,To Do,09/Feb/24 8:14 AM,09/Feb/24 8:17 AM
+Test,TC-452,A minimum limit error is displayed if the user is trying to execute an order with a purchase price less than the available limit.,Medium,To Do,09/Feb/24 8:07 AM,09/Feb/24 8:14 AM
+Test,TC-451,The insufficient balance warning message if the user selects a payment method with a balance less than trying to spend,Medium,To Do,09/Feb/24 8:01 AM,09/Feb/24 8:01 AM
+Test,TC-450,User can tap on the arrow button to switch the focus between inputs,Medium,To Do,09/Feb/24 7:52 AM,13/Feb/24 3:23 AM
+Test,TC-449,Previously selected values should be reset if the user triggers the opposite token type field for value selection,Medium,To Do,09/Feb/24 7:47 AM,13/Feb/24 3:22 AM
+Test,TC-448,User can trigger the FT field to select the values,Medium,To Do,09/Feb/24 7:45 AM,13/Feb/24 3:22 AM
+Test,TC-447,User can select FT values only according to the FT pattern,Medium,To Do,09/Feb/24 5:35 AM,09/Feb/24 8:15 AM
+Test,TC-446,User can close the purchase FT 3DS confirmation modal,Medium,To Do,09/Feb/24 5:32 AM,09/Feb/24 5:32 AM
+Test,TC-445,Unverified user cannot get a GLD certificate (API),Medium,To Do,06/Feb/24 8:25 AM,06/Feb/24 8:25 AM
+Test,TC-444,should register user and complete signup flow  (API),Medium,To Do,06/Feb/24 8:19 AM,06/Feb/24 8:19 AM
+Test,TC-443,should test get Transactions request (API),Medium,To Do,06/Feb/24 8:18 AM,06/Feb/24 8:19 AM
+Test,TC-442,should test blockchain health request (API),Medium,To Do,06/Feb/24 8:18 AM,06/Feb/24 8:18 AM
+Test,TC-441,Unverified user can get wallets list (API),Medium,To Do,06/Feb/24 8:18 AM,06/Feb/24 8:18 AM
+Test,TC-440,Unverified user cannot withdraw FT wallet (API),Medium,To Do,06/Feb/24 8:16 AM,06/Feb/24 8:16 AM
+Test,TC-439,Unverified user cannot deposit FT wallet (API),Medium,To Do,06/Feb/24 8:16 AM,06/Feb/24 8:16 AM
+Test,TC-438,Unauthorized user cannot withdraw from FT wallet (API),Medium,To Do,06/Feb/24 8:16 AM,06/Feb/24 8:16 AM
+Test,TC-437,Unauthenticated user cannot deposit FT wallet (API),Medium,To Do,06/Feb/24 8:16 AM,06/Feb/24 8:16 AM
+Test,TC-436,Unauthenticated user cannot wallets list (API),Medium,To Do,06/Feb/24 8:15 AM,06/Feb/24 8:15 AM
+Test,TC-435,Unauthenticated user cannot wallets list  (API),Medium,To Do,06/Feb/24 8:11 AM,06/Feb/24 8:11 AM
+Test,TC-434,Authorized user cannot withdraw from FT wallet to FT wallet (API),Medium,To Do,06/Feb/24 8:10 AM,06/Feb/24 8:10 AM
+Test,TC-433,Authorized user cannot withdraw from FT wallet more that less allowed money amount (API),Medium,To Do,06/Feb/24 8:10 AM,06/Feb/24 8:10 AM
+Test,TC-432,Authorized user cannot withdraw from FT wallet more that max allowed money amount (API),Medium,To Do,06/Feb/24 8:10 AM,06/Feb/24 8:10 AM
+Test,TC-431,Authorized user cannot withdraw from FT wallet more than it balance (API),Medium,To Do,06/Feb/24 8:10 AM,06/Feb/24 8:10 AM
+Test,TC-430,Authorized user cannot withdraw FT wallet using system wallet (API),Medium,To Do,06/Feb/24 8:09 AM,06/Feb/24 8:09 AM
+Test,TC-429,Authorized user can withdraw from FT wallet (API),Medium,To Do,06/Feb/24 8:09 AM,06/Feb/24 8:09 AM
+Test,TC-428,An unverified user can transfer MT ,Medium,To Do,06/Feb/24 8:07 AM,06/Feb/24 8:07 AM
+Test,TC-427,Authorized user can transfer MT (API),Medium,To Do,06/Feb/24 8:06 AM,06/Feb/24 8:06 AM
+Test,TC-426,Authorized user can transfer MT to an unverified user (API),Medium,To Do,06/Feb/24 8:06 AM,06/Feb/24 8:06 AM
+Test,TC-425,Authorized user cannot execute Sell-out MT order with amount more than exceed limit (API),Medium,To Do,06/Feb/24 8:05 AM,06/Feb/24 8:05 AM
+Test,TC-424,Authorized user cannot sell-out MT using Credit Card as a destination method (API),Medium,To Do,06/Feb/24 8:05 AM,06/Feb/24 8:05 AM
+Test,TC-423,Authorized user cannot sell-out MT using MT wallet as a destination method (API),Medium,To Do,06/Feb/24 8:04 AM,06/Feb/24 8:04 AM
+Test,TC-422,Authorized user can sell-out MT (API),Medium,To Do,06/Feb/24 8:04 AM,06/Feb/24 8:04 AM
+Test,TC-421,Authorized user cannot purchase MT using MT wallet as a payment method (API),Medium,To Do,06/Feb/24 8:04 AM,06/Feb/24 8:04 AM
+Test,TC-420,Authorized user cannot purchase MT more than exceeding limit (API),Medium,To Do,06/Feb/24 8:02 AM,06/Feb/24 8:02 AM
+Test,TC-419,Authorized user can purchase MT using Credit Card as a payment method (API),Medium,To Do,06/Feb/24 8:02 AM,06/Feb/24 8:02 AM
+Test,TC-418,Authorized user can purchase MT using system wallet as a payment method (API),Medium,To Do,06/Feb/24 8:02 AM,06/Feb/24 8:02 AM
+Test,TC-417,Authorized user cannot deposit FT wallet using system wallet (API),Medium,To Do,06/Feb/24 8:01 AM,06/Feb/24 8:01 AM
+Test,TC-416,Authorized user cannot deposit FT wallet less the limit (API),Medium,To Do,06/Feb/24 7:59 AM,06/Feb/24 7:59 AM
+Test,TC-415,Authorized user cannot deposit FT wallet more than the exceeded limit (API),Medium,To Do,06/Feb/24 7:59 AM,06/Feb/24 7:59 AM
+Test,TC-414,Authorized user can deposit FT wallet (API),Medium,To Do,06/Feb/24 7:58 AM,06/Feb/24 7:58 AM
+Test,TC-413,Unauthenticated user cannot trigger email validation (API),Medium,To Do,06/Feb/24 7:57 AM,06/Feb/24 7:57 AM
+Test,TC-412,Unauthenticated user cannot get username data (API),Medium,To Do,06/Feb/24 7:57 AM,06/Feb/24 7:57 AM
+Test,TC-411,Unauthenticated user cannot edit nickname (API),Medium,To Do,06/Feb/24 7:56 AM,06/Feb/24 7:56 AM
+Test,TC-410,Unauthenticated user cannot get terms docs request (API),Medium,To Do,06/Feb/24 7:56 AM,06/Feb/24 7:56 AM
+Test,TC-409,Unauthenticated user cannot get transfer info docs request (API),Medium,To Do,06/Feb/24 7:56 AM,06/Feb/24 7:56 AM
+Test,TC-408,Unauthenticated user cannot get deposit info docs request (API),Medium,To Do,06/Feb/24 7:56 AM,06/Feb/24 7:56 AM
+Test,TC-407,Unauthenticated user cannot get sale info docs request (API),Medium,To Do,06/Feb/24 7:56 AM,06/Feb/24 7:56 AM
+Test,TC-406,Unauthenticated user cannot get purchase info docs request (API),Medium,To Do,06/Feb/24 7:55 AM,06/Feb/24 7:55 AM
+Test,TC-405,Unauthenticated user cannot request a list of his contacts (API),Medium,To Do,06/Feb/24 7:55 AM,06/Feb/24 7:55 AM
+Test,TC-404,Unauthenticated user cannot get avatars list (API),Medium,To Do,06/Feb/24 7:55 AM,06/Feb/24 7:55 AM
+Test,TC-403,Authorized user cannot get a GLD certificate with invalid query (API),Medium,To Do,06/Feb/24 7:54 AM,06/Feb/24 7:54 AM
+Test,TC-402,Unauthenticated user cannot get a GLD certificate (API),Medium,To Do,06/Feb/24 7:53 AM,06/Feb/24 7:53 AM
+Test,TC-401,Authorized user can get a GLD certificate (API),Medium,To Do,06/Feb/24 7:52 AM,06/Feb/24 7:52 AM
+Test,TC-400,Authorized user can get username data (API),Medium,To Do,06/Feb/24 7:52 AM,06/Feb/24 7:52 AM
+Test,TC-399,Authorized user can get terms docs request  (API),Medium,To Do,06/Feb/24 7:51 AM,06/Feb/24 7:51 AM
+Test,TC-398,Authorized user can get transfer info docs request  (API),Medium,To Do,06/Feb/24 7:51 AM,06/Feb/24 7:51 AM
+Test,TC-397,Authorized user can get deposit info docs request (API),Medium,To Do,06/Feb/24 7:51 AM,06/Feb/24 7:51 AM
+Test,TC-396,Authorized user can get purchase info docs request  (API),Medium,To Do,06/Feb/24 7:51 AM,06/Feb/24 7:51 AM
+Test,TC-395,Authorized user can request a list of his contacts (API),Medium,To Do,06/Feb/24 7:51 AM,06/Feb/24 7:51 AM
+Test,TC-394,Authorized user can get avatars list (API),Medium,To Do,06/Feb/24 7:50 AM,06/Feb/24 7:50 AM
+Test,TC-393,Authorized user can edit nickname  (API),Medium,To Do,06/Feb/24 7:50 AM,06/Feb/24 7:50 AM
+Test,TC-392,Authorized user can get user short details data (API),Medium,To Do,06/Feb/24 7:50 AM,06/Feb/24 7:50 AM
+Test,TC-391,Authorized user can add a new contact (API),Medium,To Do,06/Feb/24 7:50 AM,06/Feb/24 7:50 AM
+Test,TC-390,Unverified user cannot sellout MT (API),Medium,To Do,06/Feb/24 7:49 AM,06/Feb/24 7:49 AM
+Test,TC-389,Unverified user cannot get order details (API),Medium,To Do,06/Feb/24 7:49 AM,06/Feb/24 7:49 AM
+Test,TC-388,Unverified user cannot execute purchase MT order (API),Medium,To Do,06/Feb/24 7:48 AM,06/Feb/24 7:48 AM
+Test,TC-387,Unauthenticated user cannot sellout MT (API),Medium,To Do,06/Feb/24 7:48 AM,06/Feb/24 7:48 AM
+Test,TC-386,Unauthenticated user cannot get order status (API),Medium,To Do,06/Feb/24 7:48 AM,06/Feb/24 7:48 AM
+Test,TC-385,Unauthenticated user cannot get order details (API),Medium,To Do,06/Feb/24 7:47 AM,06/Feb/24 7:47 AM
+Test,TC-384,Unauthenticated user cannot confirm MT order (API),Medium,To Do,06/Feb/24 7:47 AM,06/Feb/24 7:47 AM
+Test,TC-383,Unauthenticated user cannot execute purchase MT order (API),Medium,To Do,06/Feb/24 7:47 AM,06/Feb/24 7:47 AM
+Test,TC-382,Authorized user can get order status (API),Medium,To Do,06/Feb/24 7:47 AM,06/Feb/24 7:47 AM
+Test,TC-381,Authorized user can get GLD price (API),Medium,To Do,06/Feb/24 7:47 AM,06/Feb/24 7:47 AM
+Test,TC-380,Unauthenticated user cannot delete a credit card (API),Medium,To Do,06/Feb/24 7:46 AM,06/Feb/24 7:46 AM
+Test,TC-379,Unauthenticated user cannot delete a credit card,Medium,To Do,06/Feb/24 7:45 AM,06/Feb/24 7:45 AM
+Test,TC-378,Unauthenticated user cannot add credit card (API) ,Medium,To Do,06/Feb/24 7:45 AM,06/Feb/24 7:45 AM
+Test,TC-377,Unauthenticated user cannot get credit cards list (API),Medium,To Do,06/Feb/24 7:45 AM,06/Feb/24 7:45 AM
+Test,TC-376,Authorized user can get credit cards list (API),Medium,To Do,06/Feb/24 7:44 AM,06/Feb/24 7:44 AM
+Test,TC-375,Authorized user cannot add a credit card with invalid card issuer (API),Medium,To Do,06/Feb/24 7:44 AM,06/Feb/24 7:44 AM
+Test,TC-374,Authorized user cannot add a credit card twice (API),Medium,To Do,06/Feb/24 7:44 AM,06/Feb/24 7:44 AM
+Test,TC-373,Authorized user can delete a credit card  (API),Medium,To Do,06/Feb/24 7:42 AM,06/Feb/24 7:42 AM
+Test,TC-372,Authorized user can add a credit card (API),Medium,To Do,06/Feb/24 7:41 AM,06/Feb/24 7:42 AM
+Test,TC-371,"""Sender/Recipient ID was copied in buffer"" toast message is displayed after using the copy button in the user details section",Medium,To Do,19/Jan/24 9:19 AM,19/Jan/24 9:19 AM
+Test,TC-370,Canceled transfers don't have a blockchain button,Medium,To Do,19/Jan/24 9:18 AM,19/Jan/24 9:19 AM
+Test,TC-369,"""From"" and ""Sender ID"" fields are displayed for incoming transfers in user details section",Medium,To Do,19/Jan/24 9:15 AM,19/Jan/24 9:15 AM
+Test,TC-368,"""To"" and ""Recipient ID"" fields are displayed for outgoing transfers in user details section",Medium,To Do,19/Jan/24 9:14 AM,19/Jan/24 9:15 AM
+Test,TC-367,User can expand/collapse information dropdown for Canceled Transfers,Medium,To Do,19/Jan/24 9:12 AM,19/Jan/24 9:12 AM
+Test,TC-366,Information dropdown is displayed on the top of details for Canceled transfers,Medium,To Do,19/Jan/24 9:12 AM,19/Jan/24 9:12 AM
+Test,TC-365,User can copy the recipient/sender ID using the copy button opposite the ID field,Medium,To Do,19/Jan/24 9:10 AM,19/Jan/24 9:10 AM
+Test,TC-364,Recipient/Sender information is displayed in the first block of Transfer details,Medium,To Do,19/Jan/24 9:09 AM,19/Jan/24 9:09 AM
+Test,TC-363,"Recipient information (avatar, name, id) is displayed in the first block of transfer details",Medium,To Do,19/Jan/24 9:08 AM,19/Jan/24 9:08 AM
+Test,TC-359,"Expired credit card has ""Can't be used (expired)"" label",Medium,To Do,20/Dec/23 7:05 AM,20/Dec/23 7:05 AM
+Test,TC-358,User cannot select expired credit card as a payment method,Medium,To Do,20/Dec/23 7:05 AM,20/Dec/23 7:05 AM
+Test,TC-357,"User can collapse the dropdown via the ""X"" close button all over the app",Medium,To Do,20/Dec/23 6:55 AM,20/Dec/23 6:55 AM
+Test,TC-352,KYC verification is triggered after redact and decline the previous verification,Medium,To Do,20/Dec/23 4:02 AM,20/Dec/23 4:02 AM
+Test,TC-351,KYC status should be changed after redact and decline the previous verification,Medium,To Do,20/Dec/23 4:01 AM,20/Dec/23 4:02 AM
+Test,TC-350,Purchase MT order should be executed if user removed the CC used as a payment method,Medium,To Do,08/Dec/23 7:35 AM,08/Dec/23 7:35 AM
+Test,TC-349,User can deposit FT account in different currencies,Medium,To Do,08/Dec/23 3:41 AM,08/Dec/23 3:41 AM
+Test,TC-348,User can deposit FT account,Medium,To Do,08/Dec/23 3:40 AM,08/Dec/23 3:40 AM
+Test,TC-347,User can purchase a valid amount of MT ,Medium,To Do,08/Dec/23 3:38 AM,09/Feb/24 8:49 AM
+Test,TC-345,Keyboard is closing on the recipients list screen,Medium,To Do,06/Dec/23 5:14 AM,06/Dec/23 5:15 AM
+Test,TC-344,Order should be canceled if account balance becomes insufficient during the order execution,Medium,To Do,05/Dec/23 4:19 AM,05/Dec/23 4:19 AM
+Test,TC-343,User can successfully add the CC if all validation passed,Medium,To Do,05/Dec/23 3:42 AM,05/Dec/23 3:42 AM
+Test,TC-342,User can see the error message with explanation if trying to add the CC with rejected params,Medium,To Do,05/Dec/23 3:38 AM,05/Dec/23 3:38 AM
+Test,TC-338,User can add the previously rejected CC if all issues have been fixed,Medium,To Do,04/Dec/23 9:45 AM,06/Dec/23 5:16 AM
+Test,TC-337,User cannot add the CC if payment provider return an error code,Medium,To Do,04/Dec/23 9:29 AM,04/Dec/23 9:29 AM
+Test,TC-329,My test #1,Medium,To Do,16/Nov/23 6:36 AM,16/Nov/23 6:36 AM
+Test,TC-326,User can see the spot price chart with the correct data ,Medium,To Do,15/Nov/23 10:42 AM,15/Nov/23 10:42 AM
+Test,TC-324,User cannot trigger 2FA setup for the same phone number twice,Medium,To Do,15/Nov/23 3:05 AM,15/Nov/23 3:05 AM
+Test,TC-321,"User can open the Details of the ""Declined KYC"" via the toast message",Medium,To Do,15/Nov/23 2:04 AM,15/Nov/23 2:04 AM
+Test,TC-320,"""Your verification is Declined"" toast message is displayed if verification fails",Medium,To Do,15/Nov/23 2:03 AM,15/Nov/23 2:03 AM
+Test,TC-319,"""You are successfully Verified"" toast message is displayed",Medium,To Do,15/Nov/23 2:03 AM,15/Nov/23 2:03 AM
+Test,TC-318,"""Your personality is Under Review"" toast message is displayed",Medium,To Do,15/Nov/23 2:02 AM,15/Nov/23 2:02 AM
+Test,TC-317,User can switch the device during the KYC verification to pass it,Medium,To Do,15/Nov/23 2:01 AM,15/Nov/23 2:01 AM
+Test,TC-316,User can cancel the KYC verification,Medium,To Do,15/Nov/23 1:59 AM,15/Nov/23 1:59 AM
+Test,TC-315,User can start the KYC verification from the initial modal,Medium,To Do,15/Nov/23 1:58 AM,15/Nov/23 1:58 AM
+Test,TC-314,KYC verification is triggered if an unverified user is trying to Purchase MT,Medium,To Do,15/Nov/23 1:55 AM,15/Nov/23 1:56 AM
+Test,TC-313,KYC verification is triggered if an unverified user is trying to Purchase FT,Medium,To Do,15/Nov/23 1:54 AM,15/Nov/23 1:56 AM
+Test,TC-312,User can scroll the document in the bottom sheet,Medium,To Do,15/Nov/23 1:53 AM,15/Nov/23 1:53 AM
+Test,TC-311,Documents content is displayed in the bottom sheet,Medium,To Do,15/Nov/23 1:52 AM,16/Feb/24 2:07 AM
+Test,TC-310,"User can open and read the ""Terms of Use"" document",Medium,To Do,15/Nov/23 1:52 AM,15/Nov/23 1:52 AM
+Test,TC-309,"User can open and read the ""Privacy Policy and Statement"" document",Medium,To Do,15/Nov/23 1:51 AM,15/Nov/23 1:51 AM
+Test,TC-308,"User can open the ""Documents"" screen",Medium,To Do,15/Nov/23 1:51 AM,15/Nov/23 1:51 AM
+Test,TC-307,User cannot switch the toast notification toggle,Medium,To Do,15/Nov/23 1:50 AM,15/Nov/23 1:50 AM
+Test,TC-306,Toast notification toggle is turned on by default,Medium,To Do,15/Nov/23 1:49 AM,15/Nov/23 1:49 AM
+Test,TC-305,User can turn on/off the email notification toggle,Medium,To Do,15/Nov/23 1:48 AM,15/Nov/23 1:48 AM
+Test,TC-304,User can turn on/off the push notifications toggle,Medium,To Do,15/Nov/23 1:48 AM,15/Nov/23 1:48 AM
+Test,TC-303,"User can open the ""Notifications"" screen",Medium,To Do,15/Nov/23 1:48 AM,15/Nov/23 1:48 AM
+Test,TC-302,Saved Credit Card is displayed according to design,Medium,To Do,15/Nov/23 1:47 AM,16/Feb/24 2:09 AM
+Test,TC-301,User can remove the CC from the Payment Methods list,Medium,To Do,15/Nov/23 1:47 AM,15/Nov/23 1:47 AM
+Test,TC-300,User can add the CC to the Payment Methods list,Medium,To Do,15/Nov/23 1:46 AM,15/Nov/23 1:46 AM
+Test,TC-299,User can see all saved CC in the Payment Methods list,Medium,To Do,15/Nov/23 1:46 AM,15/Nov/23 1:46 AM
+Test,TC-298,User can see the empty state on the Payment Methods screen if there is no CC added,Medium,To Do,15/Nov/23 1:45 AM,15/Nov/23 1:45 AM
+Test,TC-297,"User can open the ""Payment methods"" screen",Medium,To Do,15/Nov/23 1:44 AM,15/Nov/23 1:44 AM
+Test,TC-296,User can change system currency from the Settings,Medium,To Do,15/Nov/23 1:42 AM,15/Nov/23 1:42 AM
+Test,TC-295,Current system currency is displayed according to design,Medium,To Do,15/Nov/23 1:41 AM,15/Nov/23 1:41 AM
+Test,TC-294,Error message is displayed if user select the incorrect password,Medium,To Do,15/Nov/23 1:41 AM,15/Nov/23 1:41 AM
+Test,TC-293,User can select a password that meets all required validations,Medium,To Do,15/Nov/23 1:40 AM,15/Nov/23 1:40 AM
+Test,TC-292,User can reset the profile password using the old password,Medium,To Do,15/Nov/23 1:38 AM,15/Nov/23 1:38 AM
+Test,TC-291,Resend OTP code has 3 minutes timeout countdown,Medium,To Do,15/Nov/23 1:36 AM,15/Nov/23 1:36 AM
+Test,TC-290,User can resend an OTP code to the previously selected phone number,Medium,To Do,15/Nov/23 1:35 AM,15/Nov/23 1:35 AM
+Test,TC-289,User can input only digits in the OTP field,Medium,To Do,15/Nov/23 1:34 AM,15/Nov/23 1:34 AM
+Test,TC-288,"""Submit"" button is active after filling in the OTP field",Medium,To Do,15/Nov/23 1:34 AM,15/Nov/23 1:34 AM
+Test,TC-287,"User navigate to the ""Enter Code"" screen after tapping the ""Send Me Verification Code"" button",Medium,To Do,15/Nov/23 1:32 AM,15/Nov/23 1:32 AM
+Test,TC-286,The amount of GLD to transfer is automatically recalculated into the system currency according to the current purchase exchange rate,Medium,To Do,15/Nov/23 1:31 AM,15/Nov/23 1:31 AM
+Test,TC-285,"OTP is triggered after using the ""Send Me Verification Code"" button",Medium,To Do,15/Nov/23 1:29 AM,15/Nov/23 1:29 AM
+Test,TC-284,Phone number field is prefilled according to the selected previously during the Onboarding flow,Medium,To Do,15/Nov/23 1:28 AM,06/Dec/23 6:37 AM
+Test,TC-283,User can select only the valid phone number,Medium,To Do,15/Nov/23 1:26 AM,15/Nov/23 1:26 AM
+Test,TC-282,"User navigated to the ""Phone # verification screen"" after tapping the ""2FA"" button",Medium,To Do,15/Nov/23 1:26 AM,15/Nov/23 1:26 AM
+Test,TC-281,"User can open the Account security screen via tapping on the ""Account security"" button",Medium,To Do,15/Nov/23 1:22 AM,15/Nov/23 1:22 AM
+Test,TC-280,"Current 2FA status is displayed in the ""Account security"" field",Medium,To Do,15/Nov/23 1:21 AM,15/Nov/23 1:24 AM
+Test,TC-279,Account status displayed according the KYC status,Medium,To Do,15/Nov/23 1:20 AM,15/Nov/23 1:20 AM
+Test,TC-278,Transactions in Blockchain opening on the separate page in the browser,Medium,To Do,15/Nov/23 1:18 AM,15/Nov/23 1:18 AM
+Test,TC-277,"User can open the blockchain details via ""Transactions in Blockchain"" button",Medium,To Do,15/Nov/23 1:15 AM,15/Nov/23 1:15 AM
+Test,TC-276,Account details are displayed according to design,Medium,To Do,15/Nov/23 1:14 AM,15/Nov/23 1:14 AM
+Test,TC-275,User can copy data from each field of the account details,Medium,To Do,15/Nov/23 1:13 AM,15/Nov/23 1:13 AM
+Test,TC-274,The generated certificate is displayed the correct data,Medium,To Do,15/Nov/23 1:11 AM,15/Nov/23 1:11 AM
+Test,TC-273,Certificate is generated according to design,Medium,To Do,15/Nov/23 1:10 AM,06/Dec/23 5:17 AM
+Test,TC-272,Certificate is generated in the PDF format,Medium,To Do,15/Nov/23 1:10 AM,15/Nov/23 1:10 AM
+Test,TC-271,User can export auto-generated certificate,Medium,To Do,15/Nov/23 1:09 AM,15/Nov/23 1:09 AM
+Test,TC-270,"The ""Certificate of ownership"" button is disabled if a user has a zero MT balance",Medium,To Do,15/Nov/23 1:09 AM,15/Nov/23 1:09 AM
+Test,TC-269,"User can navigate to the ""Settings"" screen",Medium,To Do,15/Nov/23 1:04 AM,15/Nov/23 1:04 AM
+Test,TC-268,User can see full personal information after passing the KYC verification,Medium,To Do,15/Nov/23 1:03 AM,15/Nov/23 1:03 AM
+Test,TC-267,User can select MT values only according to the MT pattern,Medium,To Do,15/Nov/23 12:57 AM,09/Feb/24 8:14 AM
+Test,TC-266,"User can proceed the purchase FT flow via the ""Continue"" button after filling in all required fields and passing all validations",Medium,To Do,15/Nov/23 12:54 AM,15/Nov/23 12:54 AM
+Test,TC-265,"User can see the limits for Purchase transactions by using the ""See details"" button",Medium,To Do,15/Nov/23 12:49 AM,15/Nov/23 12:49 AM
+Test,TC-264,"User can save the credit card as a payment method by activating the ""Save"" toggle during the purchase FT flow",Medium,To Do,15/Nov/23 12:48 AM,15/Nov/23 12:48 AM
+Test,TC-263,"User can select the purchase FT payment method by using ""Choose Payment Method"" button",Medium,To Do,15/Nov/23 12:45 AM,15/Nov/23 12:45 AM
+Test,TC-262,User cannot purchase FT amount more or less than max/min limits,Medium,To Do,15/Nov/23 12:45 AM,15/Nov/23 12:45 AM
+Test,TC-261,User can purchase the FT amount only according to design format,Medium,To Do,15/Nov/23 12:44 AM,15/Nov/23 12:44 AM
+Test,TC-260,"User can add purchase FT payment method via ""+ ADD NEW CARD"" button",Medium,To Do,15/Nov/23 12:44 AM,15/Nov/23 12:44 AM
+Test,TC-259,"User can select the purchase FT payment method by using ""Choose Payment Method"" button",Medium,To Do,15/Nov/23 12:41 AM,15/Nov/23 12:41 AM
+Test,TC-258,Deposited amount of MT can be a fractional,Medium,To Do,15/Nov/23 12:40 AM,15/Nov/23 12:40 AM
+Test,TC-257,"""Depositing ** GLDW Canceled"" toast message is displayed if deposit fails",Medium,To Do,15/Nov/23 12:36 AM,15/Nov/23 12:36 AM
+Test,TC-256,"""Depositing ** GLDW Successful"" toast message is displayed",Medium,To Do,15/Nov/23 12:36 AM,15/Nov/23 12:36 AM
+Test,TC-255,"""Depositing ** GLDW In Progress"" toast message is displayed",Medium,To Do,15/Nov/23 12:36 AM,15/Nov/23 12:36 AM
+Test,TC-254,"""Send ** GLD"" Canceled"" toast message is displayed if transfer fails",Medium,To Do,15/Nov/23 12:31 AM,15/Nov/23 12:31 AM
+Test,TC-253,"""Send ** GLD"" Successful"" toast message is displayed",Medium,To Do,15/Nov/23 12:31 AM,15/Nov/23 12:31 AM
+Test,TC-252,"User can finalize the MT Transfer by using the ""Confirm Order"" button",Medium,To Do,15/Nov/23 12:28 AM,15/Nov/23 12:28 AM
+Test,TC-251,User can see the previously selected Recipient's Name and ID,Medium,To Do,15/Nov/23 12:23 AM,15/Nov/23 12:23 AM
+Test,TC-250,"""Sell ** GLD In Progress"" toast message is displayed",Medium,To Do,15/Nov/23 12:16 AM,15/Nov/23 12:17 AM
+Test,TC-249,User can see the MT purchase transaction details by tapping on the toast message,Medium,To Do,15/Nov/23 12:07 AM,15/Nov/23 12:07 AM
+Test,TC-248,User can see the FT sell-out transaction details by tapping on the toast message,Medium,To Do,15/Nov/23 12:06 AM,15/Nov/23 12:08 AM
+Test,TC-247,"User can proceed the MT sell-out flow via the ""Continue"" button after filling in all required fields and passing all validations",Medium,To Do,15/Nov/23 12:04 AM,15/Nov/23 12:04 AM
+Test,TC-246,"""Withdrawal ** GLDW"" Canceled"" toast message is displayed if order fails",Medium,To Do,14/Nov/23 11:56 PM,14/Nov/23 11:56 PM
+Test,TC-245,"""Withdrawal ** GLDW"" Successful"" toast message is displayed",Medium,To Do,14/Nov/23 11:56 PM,14/Nov/23 11:56 PM
+Test,TC-244,"""Withdrawal ** GLDW"" In Progress"" toast message is displayed",Medium,To Do,14/Nov/23 11:55 PM,14/Nov/23 11:55 PM
+Test,TC-243,"User can finalize the FT sell-out by using the ""Confirm Order"" button",Medium,To Do,14/Nov/23 11:52 PM,14/Nov/23 11:52 PM
+Test,TC-242,"Previously selected destination of transaction is displayed on the ""Confirm Order"" screen",Medium,To Do,14/Nov/23 11:50 PM,14/Nov/23 11:51 PM
+Test,TC-241,Sell-out FT order details data is displayed according to design format,Medium,To Do,14/Nov/23 11:47 PM,15/Nov/23 12:11 AM
+Test,TC-240,"The ""Sale"" type of transaction is displayed on the ""Confirm Order"" screen",Medium,To Do,14/Nov/23 11:45 PM,14/Nov/23 11:45 PM
+Test,TC-239,"User redirects to the ""Confirm Order"" screen to verify order details after using the ""Continue"" button on the ""Sell FT"" screen",Medium,To Do,14/Nov/23 11:44 PM,14/Nov/23 11:45 PM
+Test,TC-238,"User can proceed the FT sell-out flow via the ""Continue"" button after filling in all required fields and passing all validations",Medium,To Do,14/Nov/23 11:42 PM,15/Nov/23 12:04 AM
+Test,TC-237,"The ""Continue"" button is disabled if any validation fails",Medium,To Do,14/Nov/23 11:40 PM,14/Nov/23 11:40 PM
+Test,TC-236,User can open the limits information,Medium,To Do,14/Nov/23 11:39 PM,14/Nov/23 11:39 PM
+Test,TC-235,User can add the CC as a destination of transaction,Medium,To Do,14/Nov/23 11:38 PM,14/Nov/23 11:38 PM
+Test,TC-234,User can open the Purchase transaction information via info button,Medium,To Do,14/Nov/23 11:37 PM,06/Dec/23 6:13 AM
+Test,TC-233,Transfer MT order details data is displayed according to design format,Medium,To Do,14/Nov/23 11:36 PM,15/Nov/23 12:25 AM
+Test,TC-232,User can open the Transfer transaction information via info button,Medium,To Do,14/Nov/23 11:36 PM,15/Nov/23 12:19 PM
+Test,TC-231,User can open the Withdrawal transaction information via info button,Medium,To Do,14/Nov/23 11:35 PM,06/Dec/23 6:22 AM
+Test,TC-230,User can select the destination of transaction,Medium,To Do,14/Nov/23 11:30 PM,14/Nov/23 11:30 PM
+Test,TC-229,User can see the current FT account balance in the FT field,Medium,To Do,14/Nov/23 11:30 PM,14/Nov/23 11:30 PM
+Test,TC-228,User can specify the quantity of Metal tokens only according to the FT pattern,Medium,To Do,14/Nov/23 11:27 PM,14/Nov/23 11:27 PM
+Test,TC-227,3DS is triggered if the user selects the CC as a payment method,Medium,To Do,14/Nov/23 11:23 PM,14/Nov/23 11:24 PM
+Test,TC-226,"User I can see exchange rate for 1 FT on the ""Sell-out FT"" screen",Medium,To Do,14/Nov/23 11:19 PM,14/Nov/23 11:19 PM
+Test,TC-225,Currency is pre-selected if the user navigates to the immediate actions feature,Medium,To Do,14/Nov/23 11:18 PM,21/Dec/23 4:54 AM
+Test,TC-224,"User can reach the ""Sell FT"" screen only after selecting the currency",Medium,To Do,14/Nov/23 11:16 PM,14/Nov/23 11:16 PM
+Test,TC-223,The splash screen is displayed after the user selects the avatar,Medium,To Do,14/Nov/23 11:07 PM,14/Nov/23 11:07 PM
+Test,TC-222,User can scroll the document's content ,Medium,To Do,14/Nov/23 11:05 PM,14/Nov/23 11:05 PM
+Test,TC-221,The document's content is displayed in the frame of the bottom sheet,Medium,To Do,14/Nov/23 11:04 PM,14/Nov/23 11:04 PM
+Test,TC-220,"User can see and accept the ""Privacy Policy and Statement"" document",Medium,To Do,14/Nov/23 11:03 PM,14/Nov/23 11:03 PM
+Test,TC-219,"User can see and accept the ""Terms of use"" document",Medium,To Do,14/Nov/23 11:03 PM,14/Nov/23 11:03 PM
+Test,TC-218,"User can select only the ""Individual"" type of account",Medium,To Do,14/Nov/23 11:02 PM,14/Nov/23 11:02 PM
+Test,TC-217,User can provide a phone number,Medium,To Do,14/Nov/23 10:59 PM,14/Nov/23 10:59 PM
+Test,TC-216,User can select an empty avatar with the nickname initials pattern,Medium,To Do,14/Nov/23 10:49 PM,14/Nov/23 10:49 PM
+Test,TC-215,User can select the avatar from the avatar list,Medium,To Do,14/Nov/23 10:47 PM,14/Nov/23 10:47 PM
+Test,TC-214,User can select the nickname,Medium,To Do,14/Nov/23 10:46 PM,14/Nov/23 10:46 PM
+Test,TC-213,The the app button triggers the Immediate actions bottom sheet,Medium,To Do,14/Nov/23 10:44 PM,14/Nov/23 10:44 PM
+Test,TC-212,"User can open transaction history via the ""See all activity"" button ",Medium,To Do,14/Nov/23 10:38 PM,14/Nov/23 10:38 PM
+Test,TC-211,"User can open transaction history via the ""All activity"" button ",Medium,To Do,14/Nov/23 10:38 PM,14/Nov/23 10:38 PM
+Test,TC-210,Recent activity is displayed according to the MT/FT pattern,Medium,To Do,14/Nov/23 10:36 PM,14/Nov/23 10:36 PM
+Test,TC-209,User can see the ten last transactions in the recent activity list,Medium,To Do,14/Nov/23 10:35 PM,14/Nov/23 10:35 PM
+Test,TC-206,User cannot execute a Sell-out order if non-working hours are present,Medium,To Do,10/Nov/23 6:09 AM,10/Nov/23 6:11 AM
+Test,TC-205,User cannot execute a Purchase order if non-working hours are present,Medium,To Do,10/Nov/23 6:09 AM,10/Nov/23 6:12 AM
+Test,TC-203,Time and price information are displayed in the tooltip after selecting the point in the AV chart,Medium,To Do,10/Nov/23 5:39 AM,10/Nov/23 5:39 AM
+Test,TC-202,User can see tooltip with time and price information on the spot price chart,Medium,To Do,10/Nov/23 5:37 AM,14/Nov/23 10:43 PM
+Test,TC-201,Account balance displays the updated data after changing the system currency,Medium,To Do,10/Nov/23 5:35 AM,10/Nov/23 5:35 AM
+Test,TC-200,"Icon of selected MT and title ""Gold Price"" should be visible",Medium,To Do,10/Nov/23 5:33 AM,30/Apr/24 6:21 AM
+Test,TC-199,User can select different filters by time for a Gold Market chart,Medium,To Do,10/Nov/23 5:20 AM,10/Nov/23 5:20 AM
+Test,TC-198,Current spot price should be equal to the last point of the Spot Price Chart,Medium,To Do,10/Nov/23 5:19 AM,10/Nov/23 6:05 AM
+Test,TC-197,Each account has an annotation in the down left corner,Medium,To Do,09/Nov/23 7:28 AM,09/Nov/23 7:28 AM
+Test,TC-196,Gold account balance displayed according to the MT pattern,Medium,To Do,09/Nov/23 7:26 AM,09/Nov/23 7:26 AM
+Test,TC-195,Transaction history tab should be switched to the initial during the scrolling of the accounts,Medium,To Do,09/Nov/23 7:24 AM,09/Nov/23 7:24 AM
+Test,TC-194,"User can see the ""From/To"" parameter in transactions for the Sent and Receive tab for Gold account",Medium,To Do,09/Nov/23 7:23 AM,15/Nov/23 11:09 AM
+Test,TC-193,Gold and Fiat accounts have different pre-paging tabs,Medium,To Do,09/Nov/23 7:22 AM,15/Nov/23 2:15 AM
+Test,TC-192,User can see the data in the transaction history according to the type of tab,Medium,To Do,09/Nov/23 7:21 AM,09/Nov/23 7:21 AM
+Test,TC-191,User can switch between tabs in the transaction history,Medium,To Do,09/Nov/23 7:20 AM,09/Nov/23 7:20 AM
+Test,TC-190,User can collapse the transaction history by scrolling down the transaction list in the top position or by header.,Medium,To Do,09/Nov/23 7:19 AM,09/Nov/23 7:19 AM
+Test,TC-189,User can expand the transaction history by scrolling up the transaction list or header,Medium,To Do,09/Nov/23 7:18 AM,16/Nov/23 5:05 AM
+Test,TC-188,User can see the transaction history for each account,Medium,To Do,09/Nov/23 7:16 AM,09/Nov/23 7:16 AM
+Test,TC-187,AV chart's last point displays the same value as the account balance,Medium,To Do,08/Nov/23 3:23 AM,08/Nov/23 3:24 AM
+Test,TC-186,CTA buttons don't depend on the accounts widget,Medium,To Do,08/Nov/23 3:21 AM,10/Nov/23 6:27 AM
+Test,TC-185,CTA buttons contain the system operations user can initiate,Medium,To Do,08/Nov/23 3:20 AM,08/Nov/23 3:20 AM
+Test,TC-184,User can see and interact with bullets under the wallets widget,Medium,To Do,08/Nov/23 2:45 AM,08/Nov/23 2:45 AM
+Test,TC-183,The gold account displays balance in grams and is recalculated in the System currency,Medium,To Do,08/Nov/23 2:43 AM,15/Nov/23 10:54 AM
+Test,TC-182,Each account displayed its own balance ,Medium,To Do,08/Nov/23 2:42 AM,10/Nov/23 6:27 AM
+Test,TC-181,"Every wallet have a label ""Fiat/Metal wallet""",Medium,To Do,08/Nov/23 2:41 AM,08/Nov/23 2:41 AM
+Test,TC-180,User can see the list of wallets with horizontal scrolling,Medium,To Do,08/Nov/23 2:39 AM,08/Nov/23 2:39 AM
+Test,TC-179,User can see all available in the system wallets,Medium,To Do,08/Nov/23 2:38 AM,08/Nov/23 2:38 AM
+Test,TC-178,[Postponed] Every label shall be clickable and show the appropriate wallet to the User,Medium,To Do,08/Nov/23 2:37 AM,08/Nov/23 2:37 AM
+Test,TC-177,All data for the Portfolio Structure widget are received from the backend,Medium,To Do,08/Nov/23 2:37 AM,08/Nov/23 2:37 AM
+Test,TC-176,Data of the Portfolio Structure displayed according to the percentage pattern,Medium,To Do,08/Nov/23 2:35 AM,08/Nov/23 2:36 AM
+Test,TC-175,Data of the Portfolio Structure displayed as a percentage,Medium,To Do,08/Nov/23 2:34 AM,08/Nov/23 2:34 AM
+Test,TC-174,The portfolio Structure widget includes three wallets ,Medium,To Do,08/Nov/23 2:33 AM,08/Nov/23 2:33 AM
+Test,TC-173,User can see portfolio structure via the widget ,Medium,To Do,08/Nov/23 2:32 AM,08/Nov/23 2:32 AM
+Test,TC-172,The application is refreshed with the new data after the user selects the system currency,Medium,To Do,08/Nov/23 2:31 AM,08/Nov/23 2:31 AM
+Test,TC-171,User can change system currency from the Accounts screen,Medium,To Do,08/Nov/23 2:29 AM,15/Nov/23 1:43 AM
+Test,TC-170,USDT currency is selected by default,Medium,To Do,08/Nov/23 2:28 AM,08/Nov/23 2:28 AM
+Test,TC-169,When the system currency is changed all app data shall be translated into this currency,Medium,To Do,08/Nov/23 2:27 AM,08/Nov/23 2:27 AM
+Test,TC-168,The system supports two currencies,Medium,To Do,08/Nov/23 2:26 AM,08/Nov/23 2:26 AM
+Test,TC-167,User can open the list of the system currency by tap,Medium,To Do,08/Nov/23 2:25 AM,08/Nov/23 2:25 AM
+Test,TC-166,"The system currency button is displayed as a currency token (ex USDT, AUDT)",Medium,To Do,08/Nov/23 2:24 AM,08/Nov/23 2:24 AM
+Test,TC-165,Account balance cannot have negative values,Medium,To Do,08/Nov/23 2:22 AM,08/Nov/23 2:22 AM
+Test,TC-164,Account balance data displayed according to the FT pattern,Medium,To Do,08/Nov/23 2:21 AM,08/Nov/23 2:21 AM
+Test,TC-163,Account balance data is dynamic and can be updated in real-time,Medium,To Do,08/Nov/23 2:20 AM,08/Nov/23 2:20 AM
+Test,TC-162,Account balance display the data according to the system currency,Medium,To Do,08/Nov/23 2:19 AM,08/Nov/23 2:19 AM
+Test,TC-161,User can see own account balance in the account balance section,Medium,To Do,08/Nov/23 2:18 AM,08/Nov/23 2:18 AM
+Test,TC-160,Every tab in the tab bar has two states: passive and active ,Medium,To Do,08/Nov/23 2:15 AM,08/Nov/23 2:15 AM
+Test,TC-159,"Every tab, except the app, has icons and labels",Medium,To Do,08/Nov/23 2:14 AM,08/Nov/23 2:14 AM
+Test,TC-158,"Tab bar includes five static tabs (Accounts, Market, the app, Activity, Settings)",Medium,To Do,08/Nov/23 2:12 AM,08/Nov/23 2:12 AM
+Test,TC-157,User can see the tab bar during the navigation to any screen of the app,Medium,To Do,08/Nov/23 2:11 AM,06/Dec/23 5:00 AM
+Test,TC-156,Account Value chart is displaying the values according to the system currency,Medium,To Do,07/Nov/23 3:58 AM,07/Nov/23 3:58 AM
+Test,TC-155,Account Value chart is displaying the values according the account balance values,Medium,To Do,07/Nov/23 3:57 AM,07/Nov/23 3:57 AM
+Test,TC-154,"""Your Purchase of ** GLD is Canceled"" toast message is displayed",Medium,To Do,28/Sep/23 4:06 AM,28/Sep/23 4:06 AM
+Test,TC-153,"""Your Purchase of ** GLD is Executed"" toast message is displayed",Medium,To Do,28/Sep/23 4:05 AM,28/Sep/23 4:05 AM
+Test,TC-152,"""Your Purchase of ** GLD is in Progress"" toast message is displayed",Medium,To Do,28/Sep/23 4:04 AM,28/Sep/23 4:05 AM
+Test,TC-151,Every date prefiltered chard represents a full number of data points whereas the last point is the current date/time and all previously calculated data points,Medium,To Do,27/Sep/23 9:27 AM,27/Sep/23 9:27 AM
+Test,TC-150,The portfolio value chart has 12 data points for 1 year filter,Medium,To Do,27/Sep/23 8:56 AM,27/Sep/23 8:56 AM
+Test,TC-149,The portfolio value chart has 30 data points for 1 month filter,Medium,To Do,27/Sep/23 8:55 AM,27/Sep/23 8:55 AM
+Test,TC-148,The portfolio value chart has 7 data points for 1 week filter,Medium,To Do,27/Sep/23 8:55 AM,27/Sep/23 8:55 AM
+Test,TC-147,Every date prefiltered chard represents a full number of data points WHERE the last point is the current date/time and all previously calculated data points,Medium,To Do,27/Sep/23 8:54 AM,27/Sep/23 8:54 AM
+Test,TC-146,"AV chart have 4 types of filters: 1day, 1 week, 1 month, 1 year",Medium,To Do,27/Sep/23 8:52 AM,15/Nov/23 10:56 AM
+Test,TC-145,"AV Chart is displayed on the ""Accounts"" screen",Medium,To Do,27/Sep/23 8:47 AM,08/Nov/23 3:22 AM
+Test,TC-144,User can see the initial state after navigating to the Activity screen,Medium,To Do,27/Sep/23 8:02 AM,09/Nov/23 7:12 AM
+Test,TC-143,Accounts slider is displayed as bullets under the wallets section,Medium,To Do,27/Sep/23 8:01 AM,09/Nov/23 7:14 AM
+Test,TC-142,User cannot perform an infinitive scroll for accounts,Medium,To Do,27/Sep/23 8:01 AM,09/Nov/23 7:25 AM
+Test,TC-141,User can see all accounts via a horizontal scroll,Medium,To Do,27/Sep/23 7:59 AM,10/Nov/23 5:53 AM
+Test,TC-140,The activity screen has 2 tabs: Accounts and Orders,Medium,To Do,27/Sep/23 7:58 AM,09/Nov/23 7:05 AM
+Test,TC-139,User can navigate to the Activity screen,Medium,To Do,27/Sep/23 7:48 AM,09/Nov/23 7:12 AM
+Test,TC-138,"""Your Purchase of ** GLD Requires 3DS"" toast message is displayed if the user selected the credit card as a payment method",Medium,To Do,27/Sep/23 7:33 AM,27/Sep/23 7:33 AM
+Test,TC-137,"The ""Transfer"" type of transaction is displayed on the ""Confirm Order"" screen",Medium,To Do,27/Sep/23 7:19 AM,15/Nov/23 12:24 AM
+Test,TC-136,User can open the Personal Information via tapping on the Avatar area,Medium,To Do,27/Sep/23 7:14 AM,15/Nov/23 1:02 AM
+Test,TC-135,"Annotation for the ""Quantity"" field is displayed below the ""Note"" section",Medium,To Do,27/Sep/23 6:07 AM,27/Sep/23 6:07 AM
+Test,TC-134,Sell-out MT order details data is displayed according to design format,Medium,To Do,27/Sep/23 6:03 AM,15/Nov/23 12:12 AM
+Test,TC-133,Purchase order details data is displayed according to design format,Medium,To Do,27/Sep/23 6:03 AM,14/Nov/23 11:47 PM
+Test,TC-132,"Purchase order details data are changed according to the new values after the user uses the ""Update Order Price"" feature",Medium,To Do,27/Sep/23 6:00 AM,27/Sep/23 6:00 AM
+Test,TC-131,System currency displayed for the FT values by default if the user selects credit card as a payment method,Medium,To Do,27/Sep/23 5:57 AM,27/Sep/23 5:57 AM
+Test,TC-130,FT amount changes according to the currency selected in the payment method,Medium,To Do,27/Sep/23 5:56 AM,27/Sep/23 5:56 AM
+Test,TC-129,Limits should be recalculated if the user changes the Payment Method currency,Medium,To Do,27/Sep/23 5:54 AM,27/Sep/23 5:54 AM
+Test,TC-128,Once the user entered the amount of GLD to purchase system recalculating this amount in currency value and compare the result with limits,Medium,To Do,27/Sep/23 5:53 AM,27/Sep/23 5:53 AM
+Test,TC-127,Transaction fees won't be taken if the user selects FT wallet as a payment method ,Medium,To Do,27/Sep/23 5:47 AM,27/Sep/23 5:47 AM
+Test,TC-126,"Transaction fees will be taken as 1,5% if the user selects credit card as a payment method ",Medium,To Do,27/Sep/23 5:47 AM,27/Sep/23 5:47 AM
+Test,TC-125,"Previously selected payment method is displayed on the ""Confirm Order"" screen",Medium,To Do,27/Sep/23 5:44 AM,14/Nov/23 11:50 PM
+Test,TC-124,"Once the ""Update Order Price"" button is present, the user cannot finalize the MT purchase without updating the actual MT price",Medium,To Do,27/Sep/23 5:43 AM,27/Sep/23 5:43 AM
+Test,TC-123,User can close the Purchase Limits dropdown via swipe down,Medium,To Do,27/Sep/23 5:38 AM,27/Sep/23 5:38 AM
+Test,TC-122,User can close the Purchase Limits dropdown via close button,Medium,To Do,27/Sep/23 5:37 AM,27/Sep/23 5:37 AM
+Test,TC-121,Limits of the Purchase transactions appear as a dropdown ,Medium,To Do,27/Sep/23 5:36 AM,27/Sep/23 5:36 AM
+Test,TC-120,"Credit Card has a ""(not saved)"" label if added as a payment method without activating the ""Save the card"" toggle.",Medium,To Do,27/Sep/23 5:22 AM,16/Nov/23 5:14 AM
+Test,TC-119,User can re-select the payment method via the button with already selected payment,Medium,To Do,27/Sep/23 5:04 AM,27/Sep/23 5:04 AM
+Test,TC-118,"Selected payment method is displayed instead ""Choose payment method"" button",Medium,To Do,27/Sep/23 5:02 AM,27/Sep/23 5:02 AM
+Test,TC-117,User can purchase the MT amount only according to design format,Medium,To Do,27/Sep/23 5:00 AM,14/Nov/23 11:59 PM
+Test,TC-116,KYC verification is triggered if an unverified user is trying to get a certificate,Medium,To Do,27/Sep/23 4:42 AM,15/Nov/23 1:08 AM
+Test,TC-115,"User can see the limits for Purchase transactions by using the ""See details"" button",Medium,To Do,27/Sep/23 4:33 AM,27/Sep/23 5:35 AM
+Test,TC-114,"Credit Card doesn't have a ""(not saved)"" label if added as a payment/destination method with an active ""Save the card"" ",Medium,To Do,27/Sep/23 4:30 AM,27/Sep/23 5:29 AM
+Test,TC-108,"User can observe the ""haptic touch"" effect on each touch with the keyboard press",Medium,To Do,25/Sep/23 2:41 AM,25/Sep/23 2:41 AM
+Test,TC-107,"The ""Create Pin"" button is disabled until the user won't fill all digits of the PIN ",Medium,To Do,25/Sep/23 2:06 AM,25/Sep/23 2:06 AM
+Test,TC-106,Selected PIN code is stored in the backend and will be applicable for each Sign In action,Medium,To Do,25/Sep/23 2:05 AM,25/Sep/23 2:05 AM
+Test,TC-105,The PIN code should have length of 6 and digits only,Medium,To Do,25/Sep/23 2:04 AM,25/Sep/23 2:04 AM
+Test,TC-104,User cannot proceed without PIN code creation,Medium,To Do,25/Sep/23 2:02 AM,25/Sep/23 2:02 AM
+Test,TC-103,"User redirects to the ""Create PIN"" screen after finishing the ""Sign Up"" flow",Medium,To Do,25/Sep/23 2:02 AM,25/Sep/23 2:02 AM
+Test,TC-102,"User is redirected to the ""Onboarding"" screen after successful finishing the ""Sign Up"" flow",Medium,To Do,25/Sep/23 1:59 AM,25/Sep/23 1:59 AM
+Test,TC-101,"User navigated to the 3DS confirmation modal after using the ""Continue"" button on the ""Deposit"" screen",Medium,To Do,25/Sep/23 1:57 AM,15/Nov/23 12:57 AM
+Test,TC-100,"The ""Purchase"" type of transaction is displayed on the ""Confirm Order"" screen",Medium,To Do,25/Sep/23 1:49 AM,25/Sep/23 1:49 AM
+Test,TC-99,"The ""Sell"" type of transaction is displayed on the ""Confirm Order"" screen",Medium,To Do,25/Sep/23 1:49 AM,25/Sep/23 1:49 AM
+Test,TC-98,"User can save the credit card as a payment method by activating the ""Save"" toggle during the purchase MT flow",Medium,To Do,25/Sep/23 1:45 AM,15/Nov/23 12:47 AM
+Test,TC-97,"User can add purchase MT payment method via ""+ ADD NEW CARD"" button",Medium,To Do,25/Sep/23 1:45 AM,15/Nov/23 12:43 AM
+Test,TC-96,"Previously selected values are displayed if the user navigates back from the ""Confirm Order"" screen",Medium,To Do,25/Sep/23 1:44 AM,27/Sep/23 5:11 AM
+Test,TC-95,User can open the Depositing transaction information via info button,Medium,To Do,25/Sep/23 1:44 AM,06/Dec/23 6:22 AM
+Test,TC-94,"User can get an auto-generated Certificate using the ""Certificate of ownership"" button",Medium,To Do,25/Sep/23 1:43 AM,15/Nov/23 1:07 AM
+Test,TC-93,"User can finalize the MT purchase by using the ""Confirm Order"" button",Medium,To Do,25/Sep/23 1:41 AM,25/Sep/23 1:41 AM
+Test,TC-92,"The ""Update Order Price"" button appears with the ""Price has changed"" message",Medium,To Do,25/Sep/23 1:40 AM,25/Sep/23 1:40 AM
+Test,TC-91,"User can select payment method by using ""Choose Destination Method"" button",Medium,To Do,25/Sep/23 1:39 AM,25/Sep/23 1:39 AM
+Test,TC-90,"User can select the purchase MT payment method by using ""Choose Payment Method"" button",Medium,To Do,25/Sep/23 1:37 AM,15/Nov/23 12:41 AM
+Test,TC-89,"User can see the Price has changed message after 30seconds* of waiting on the ""Confirm Order"" screen",Medium,To Do,25/Sep/23 1:35 AM,25/Sep/23 1:35 AM
+Test,TC-88,"User redirects to the ""Confirm Order"" screen to verify order details after using the ""Continue"" button on the ""Buy MT"" screen",Medium,To Do,25/Sep/23 1:34 AM,27/Sep/23 6:05 AM
+Test,TC-87,"The ""Continue"" button is active if the user fills all required fields and the values pass all validation",Medium,To Do,25/Sep/23 1:33 AM,27/Sep/23 5:13 AM
+Test,TC-86,3DS verification wont be triggered if user selects FT wallet as a payment method,Medium,To Do,25/Sep/23 1:31 AM,25/Sep/23 1:31 AM
+Test,TC-85,"User is redirected to the 3DS confirmation screen after tapping on the ""Your Purchase of ** GLD Requires 3DS"" notification message ",Medium,To Do,25/Sep/23 1:30 AM,14/Nov/23 11:24 PM
+Test,TC-84,User can choose the credit card as a Payment Method,Medium,To Do,25/Sep/23 1:29 AM,25/Sep/23 1:29 AM
+Test,TC-83,User cannot purchase MT amount more or less than max/min limits,Medium,To Do,25/Sep/23 1:29 AM,25/Sep/23 1:29 AM
+Test,TC-82,Purchased amount of MT can be a fractional,Medium,To Do,25/Sep/23 1:28 AM,25/Sep/23 1:28 AM
+Test,TC-81,User can specify the quantity of Metal tokens to Purchase,Medium,To Do,25/Sep/23 1:27 AM,25/Sep/23 1:27 AM
+Test,TC-80,User can see the latest updates for the MT exchange rate after selecting the payment method,Medium,To Do,25/Sep/23 1:27 AM,06/Feb/24 6:56 AM
+Test,TC-79,User can edit nickname,Medium,To Do,25/Sep/23 1:26 AM,15/Nov/23 1:02 AM
+Test,TC-78,"""Send ** GLD"" In Progress"" toast message is displayed",Medium,To Do,24/Sep/23 9:28 AM,15/Nov/23 12:31 AM
+Test,TC-77,Load spinner is displayed until data is loaded if the user selects the valid User ID,Medium,To Do,24/Sep/23 9:23 AM,24/Sep/23 9:23 AM
+Test,TC-76,"The recipient's email address is displayed under ""User"" field if the user selects the valid User ID",Medium,To Do,24/Sep/23 9:21 AM,24/Sep/23 9:21 AM
+Test,TC-75,Saved recipients list has an empty state if there isn't any user added,Medium,To Do,24/Sep/23 9:18 AM,24/Sep/23 9:18 AM
+Test,TC-74,"User can finalize transfer on the ""Confirm Transfer"" screen",Medium,To Do,24/Sep/23 9:17 AM,24/Sep/23 9:17 AM
+Test,TC-73,"User can proceed with the ""Transfer"" flow using the ""Proceed"" button if all required fields are filled and all validations are passed",Medium,To Do,24/Sep/23 9:17 AM,24/Sep/23 9:17 AM
+Test,TC-72,User can specify the quantity of Fiat tokens to Purchase,Medium,To Do,24/Sep/23 9:14 AM,15/Nov/23 12:39 AM
+Test,TC-71,"User cannot proceed with the ""Transfer"" flow if any validation fails",Medium,To Do,24/Sep/23 9:13 AM,24/Sep/23 9:13 AM
+Test,TC-70,"The recipient doesn't saved to the list if the user didn't activate the ""Save"" toggle",Medium,To Do,24/Sep/23 9:12 AM,24/Sep/23 9:12 AM
+Test,TC-69,"User can save the recipient into the ""Saved Recipients"" list",Medium,To Do,24/Sep/23 9:10 AM,24/Sep/23 9:11 AM
+Test,TC-68,User can choose the recipient by selecting the correct User ID,Medium,To Do,24/Sep/23 9:10 AM,24/Sep/23 9:10 AM
+Test,TC-67,User can specify the quantity of Metal tokens to sent via Transfer,Medium,To Do,24/Sep/23 9:09 AM,24/Sep/23 9:09 AM
+Test,TC-66,The source of the transfer is preselected by default as a GLD wallet,Medium,To Do,24/Sep/23 9:08 AM,24/Sep/23 9:08 AM
+Test,TC-65,"User can initiate the MT Transfer by using the ""Send"" button on the Accounts screen",Medium,To Do,24/Sep/23 9:05 AM,10/Nov/23 5:57 AM
+Test,TC-64,"""Sell ** GLD Successful"" toast message is displayed",Medium,To Do,24/Sep/23 9:04 AM,15/Nov/23 12:17 AM
+Test,TC-63,"""Sell ** GLD Canceled"" toast message is displayed if order fails",Medium,To Do,24/Sep/23 9:03 AM,15/Nov/23 12:18 AM
+Test,TC-62,User can open the Sales transaction information via info button,Medium,To Do,24/Sep/23 9:02 AM,06/Dec/23 6:22 AM
+Test,TC-61,User can see the MT sell-out transaction details by tapping on the toast message,Medium,To Do,24/Sep/23 9:01 AM,15/Nov/23 12:07 AM
+Test,TC-60,User can finalize MT sell-out and receive the money on the previously selected destination method,Medium,To Do,24/Sep/23 9:00 AM,24/Sep/23 9:00 AM
+Test,TC-59,"User cannot proceed with the MT sell-out flow without using the ""Update Order Price"" feature if it appears",Medium,To Do,24/Sep/23 8:59 AM,24/Sep/23 8:59 AM
+Test,TC-58,"The ""Update Order Price"" button appears with the ""Price has changed"" message",Medium,To Do,24/Sep/23 8:59 AM,24/Sep/23 8:59 AM
+Test,TC-57,"The Price has changed message is displayed after 30s of waiting on the ""Order Details"" screen",Medium,To Do,24/Sep/23 8:57 AM,24/Sep/23 8:57 AM
+Test,TC-56,User can see the Confirm order screen of sell-out transactions to verify details,Medium,To Do,24/Sep/23 8:56 AM,24/Sep/23 8:56 AM
+Test,TC-55,"The ""Continue"" button is disabled if any validation fails",Medium,To Do,24/Sep/23 8:55 AM,15/Nov/23 12:05 AM
+Test,TC-54,Error message is displayed if the user trying to sell more or less than max/min limits ,Medium,To Do,24/Sep/23 8:54 AM,24/Sep/23 8:54 AM
+Test,TC-53,User cannot sell MT amount more or less than max/min limits,Medium,To Do,24/Sep/23 8:54 AM,24/Sep/23 8:54 AM
+Test,TC-52,Sell-out limits are configurable in the system and could be dynamic,Medium,To Do,24/Sep/23 8:43 AM,24/Sep/23 8:43 AM
+Test,TC-51,The limits of transactions screen displayed as a dropdown,Medium,To Do,24/Sep/23 8:42 AM,24/Sep/23 8:42 AM
+Test,TC-50,"User can see the limits of Sell-out transactions via using the ""See limits"" button",Medium,To Do,24/Sep/23 8:41 AM,24/Sep/23 8:41 AM
+Test,TC-49,Transaction fees won't be taken if the user selects FT wallet as a destination method ,Medium,To Do,24/Sep/23 8:40 AM,24/Sep/23 8:40 AM
+Test,TC-48,"Transaction fees will be taken as 1,5% if the user selects credit card as a destination method ",Medium,To Do,24/Sep/23 8:40 AM,27/Sep/23 5:46 AM
+Test,TC-47,User can choose available FT wallet as Destination of transaction to receive money on it,Medium,To Do,24/Sep/23 8:38 AM,24/Sep/23 8:38 AM
+Test,TC-46,User can choose the payment card as Destination of transaction to receive money on it,Medium,To Do,24/Sep/23 8:38 AM,24/Sep/23 8:38 AM
+Test,TC-45,The MT quantity can be specified as a fractional number,Medium,To Do,24/Sep/23 8:36 AM,24/Sep/23 8:36 AM
+Test,TC-44,User can specify the quantity of Metal tokens ,Medium,To Do,24/Sep/23 8:35 AM,24/Sep/23 8:35 AM
+Test,TC-43,User can initiate the MT Sell-out process,Medium,To Do,24/Sep/23 8:33 AM,14/Nov/23 11:19 PM
+Test,TC-42,"The verification code and countdown are refreshed if the user closes the OTP confirmation dropdown, updates the password, and proceeds with the flow",Medium,To Do,24/Sep/23 8:28 AM,24/Sep/23 8:28 AM
+Test,TC-41,The verification code and countdown aren't refreshing if the user closes the OTP confirmation dropdown and proceeds without changes,Medium,To Do,24/Sep/23 8:28 AM,24/Sep/23 8:28 AM
+Test,TC-40,"The user navigates back to the password creation screen after closing the ""OTP confirmation"" dropdown",Medium,To Do,24/Sep/23 8:27 AM,24/Sep/23 8:27 AM
+Test,TC-39,The OTP confirmation screen opens as a dropdown,Medium,To Do,24/Sep/23 8:27 AM,24/Sep/23 8:27 AM
+Test,TC-38,Every tap on the keyboard has a medium-level haptic touch,Medium,To Do,24/Sep/23 8:27 AM,24/Sep/23 8:27 AM
+Test,TC-37,"Right after the user enters last digit, the system automatically checks the code",Medium,To Do,24/Sep/23 8:27 AM,24/Sep/23 8:27 AM
+Test,TC-36,"A message with OTP code arrives at the mail address after redirecting to the ""OTP confirmation"" screen with the correct text",Medium,To Do,24/Sep/23 8:27 AM,24/Sep/23 8:27 AM
+Test,TC-35,(postponed) User can use the *button* to leave feedback for the support team if he's unable to receive an OTP code.,Medium,To Do,24/Sep/23 8:26 AM,24/Sep/23 8:26 AM
+Test,TC-34,All previous OTP codes are invalid after the user triggers resending an OTP code,Medium,To Do,24/Sep/23 8:26 AM,24/Sep/23 8:26 AM
+Test,TC-33,"User can proceed the ""Sign Up"" flow using the valid OTP code",Medium,To Do,24/Sep/23 8:26 AM,24/Sep/23 8:26 AM
+Test,TC-32,Sending OTP code is triggering right after confirming the selection of the password,Medium,To Do,24/Sep/23 8:24 AM,24/Sep/23 8:24 AM
+Test,TC-31,"Received OTP code contains six digits in """"xxx-xxx"""" format",Medium,To Do,24/Sep/23 8:24 AM,24/Sep/23 8:24 AM
+Test,TC-30,An OTP code arrives at a previously selected email address,Medium,To Do,24/Sep/23 8:24 AM,24/Sep/23 8:24 AM
+Test,TC-29,The Resend OTP feature became available after a 3-minute countdown,Medium,To Do,24/Sep/23 8:24 AM,24/Sep/23 8:24 AM
+Test,TC-28,User can resend an OTP code to the previously selected email address,Medium,To Do,24/Sep/23 8:23 AM,24/Sep/23 8:23 AM
+Test,TC-27,User can insert digits only on the OTP screen,Medium,To Do,24/Sep/23 8:23 AM,24/Sep/23 8:23 AM
+Test,TC-26,"User I can see exchange rate for 1 MT on the ""Sell-out MT"" screen",Medium,To Do,24/Sep/23 8:22 AM,14/Nov/23 11:25 PM
+Test,TC-25,An OTP code is available within 24 hours,Medium,To Do,24/Sep/23 8:22 AM,24/Sep/23 8:22 AM
+Test,TC-24,"The user is unable to proceed with the ""Sign Up"" flow if password validation doesn't pass",Medium,To Do,24/Sep/23 8:22 AM,24/Sep/23 8:22 AM
+Test,TC-23,"User can use show/hide password feature by tapping on the ""eye"" button",Medium,To Do,24/Sep/23 8:21 AM,24/Sep/23 8:21 AM
+Test,TC-22,"User cannot proceed the ""Sign Up"" flow without selecting a password",Medium,To Do,24/Sep/23 8:21 AM,24/Sep/23 8:21 AM
+Test,TC-21,"Password should be min 8 chars and contain at least one upper-case, lower-lower case, number, and special char",Medium,To Do,24/Sep/23 8:20 AM,24/Sep/23 8:20 AM
+Test,TC-20,User cannot select an email already in use in the system,Medium,To Do,24/Sep/23 8:20 AM,24/Sep/23 8:20 AM
+Test,TC-19,The user cannot to proceed without selecting a valid email address.,Medium,To Do,24/Sep/23 8:19 AM,24/Sep/23 8:19 AM
+Test,TC-18,"The ""Clear"" (X) button is displayed if the email field has any inputs.",Medium,To Do,24/Sep/23 8:19 AM,24/Sep/23 8:19 AM
+Test,TC-17,"User can clear email field with ""X"" button",Medium,To Do,24/Sep/23 8:05 AM,24/Sep/23 8:05 AM
+Test,TC-16,"User cannot use incorrect email format on the ""Create an account with Email"" screen",Medium,To Do,24/Sep/23 8:04 AM,24/Sep/23 8:04 AM
+Test,TC-15,The user should be redirected back to the last opened screen before closing the app during the Sign-Up flow.,Medium,To Do,24/Sep/23 8:04 AM,24/Sep/23 8:04 AM
+Test,TC-14,User can see a Splash screen after opening the app,Medium,To Do,24/Sep/23 8:03 AM,24/Sep/23 8:03 AM
+Test,TC-13,Splash screen can't be displayed longer then 3 sec ,Medium,To Do,24/Sep/23 8:03 AM,24/Sep/23 8:03 AM
+Test,TC-12,The splash screen is consistent with the the app logo design,Medium,To Do,24/Sep/23 8:02 AM,24/Sep/23 8:02 AM
+Test,TC-11,[Postponed] The splash screen has animation during the loading,Medium,To Do,24/Sep/23 8:02 AM,24/Sep/23 8:02 AM
+Test,TC-10,"The ""Sign In"" and ""Sign Up"" options are displayed on the welcome screen",Medium,To Do,24/Sep/23 8:02 AM,24/Sep/23 8:02 AM
+Test,TC-9,The welcome screen have 5 static sections in carousel,Medium,To Do,24/Sep/23 8:02 AM,24/Sep/23 8:02 AM
+Test,TC-8,User can scroll carousel via tapping on left or right side of the screen,Medium,To Do,24/Sep/23 8:01 AM,24/Sep/23 8:01 AM
+Test,TC-7,"When the user launches the app for the first time, he will land on the welcome screen.",Medium,To Do,24/Sep/23 8:01 AM,24/Sep/23 8:01 AM
+Test,TC-6,User can sign in to the app using Face ID feature,Medium,To Do,24/Sep/23 8:00 AM,24/Sep/23 8:00 AM
+Test,TC-5,User can sign in to the app using Touch ID feature,Medium,To Do,24/Sep/23 8:00 AM,24/Sep/23 8:00 AM
+Test,TC-4,User can sign in to app using PIN code,Medium,To Do,24/Sep/23 7:59 AM,24/Sep/23 7:59 AM
+Test,TC-3,User cannot sign in using incorrect email or password,Medium,To Do,24/Sep/23 7:59 AM,24/Sep/23 7:59 AM
+Test,TC-2,Login using valid email and password,Medium,To Do,24/Sep/23 7:58 AM,25/Sep/23 2:49 AM
